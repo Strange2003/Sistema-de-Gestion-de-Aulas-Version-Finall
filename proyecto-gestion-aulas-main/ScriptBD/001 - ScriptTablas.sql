@@ -1,0 +1,1 @@
+SELECT * FROM gestion_aulas.damages;
