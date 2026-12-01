@@ -19,7 +19,7 @@ services:
       - key: DB_SSL
         value: "true"
       - key: DB_NAME
-        value: gestion_aulas
+        value: test
       - key: EMAIL_PORT
         value: "2525"
       - key: JWT_SECRET
