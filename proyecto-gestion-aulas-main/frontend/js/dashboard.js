@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000/api';
+const API_URL = '/api';
 
 // Verificar si el usuario está autenticado
 const token = localStorage.getItem('token');

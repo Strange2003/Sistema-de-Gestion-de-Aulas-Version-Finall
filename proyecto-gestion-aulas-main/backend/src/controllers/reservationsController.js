@@ -1,7 +1,7 @@
 const db = require('../config/database');
-const { enviarEmailReserva, enviarEmailCancelacion } = require('../services/emailService');
-const { enviarNotificacionWhatsApp } = require('../services/whatsappService');
-const { generarQRReserva } = require('../services/qrService');
+const { enviarEmailReserva, enviarEmailCancelacion } = require('../Services/emailService');
+const { enviarNotificacionWhatsApp } = require('../Services/whatsappService');
+const { generarQRReserva } = require('../Services/qrService');
 
 // ======================================================
 // LISTAR RESERVAS

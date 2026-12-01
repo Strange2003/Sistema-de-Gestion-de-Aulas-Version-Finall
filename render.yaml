@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: gestion-aulas
+    runtime: node
+    plan: free
+    branch: deploy/render
+    buildCommand: cd proyecto-gestion-aulas-main/backend && npm ci --omit=dev
+    startCommand: cd proyecto-gestion-aulas-main/backend && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TZ
+        value: America/Guatemala
+      - key: DB_TIME_ZONE
+        value: "-06:00"
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_SSL
+        value: "true"
+      - key: DB_NAME
+        value: gestion_aulas
+      - key: EMAIL_PORT
+        value: "2525"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_HOST
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: BASE_URL
+        sync: false
+      - key: EMAIL_HOST
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false
+      - key: EMAIL_FROM
+        sync: false

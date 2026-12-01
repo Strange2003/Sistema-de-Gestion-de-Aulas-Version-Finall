@@ -30,6 +30,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use('/uploads', express.static(path.join(__dirname, '../uploads')));
 app.use('/qr', express.static(path.join(__dirname, '../public/qr')));
 app.use('/pdfs', express.static(path.join(__dirname, '../public/pdfs')));
+app.use(express.static(path.join(__dirname, '../../frontend')));
 
 console.log('__dirname:', __dirname);
 console.log('Ruta uploads:', path.join(__dirname, '../uploads'));
@@ -52,7 +53,7 @@ app.use('/api/scheduler', schedulerRoutes);
 // =========================
 // Ruta de prueba
 // =========================
-app.get('/', (req, res) => {
+app.get('/api/health', (req, res) => {
     res.json({ message: 'API funcionando correctamente' });
 });
 
